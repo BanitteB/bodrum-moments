@@ -71,6 +71,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #15556F;outline-offset
 .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
 .member{display:flex;gap:14px;align-items:center}
 .avatar{width:56px;height:56px;border-radius:50%;background:#E8DCCB;display:flex;align-items:center;justify-content:center;font-family:Outfit,sans-serif;font-weight:600;color:#6B4F2A;flex-shrink:0}
+.lang{display:flex;gap:6px}.lang button{min-width:44px;min-height:40px;border-radius:999px;font:inherit;font-weight:600;font-size:13px;cursor:pointer;border:1.5px solid #15556F;background:transparent;color:#15556F}.lang button[aria-pressed="true"]{background:#15556F;color:#fff}
 .member span{font-size:14px;color:#3B4B55}
 footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:14px;color:#3B4B55}
 @media (max-width:640px){form{grid-template-columns:1fr;padding:22px}.mini{grid-template-columns:1fr}.hero img{height:420px}.section-head h2,.local h2,.book h2,.dark h2{font-size:32px}}
@@ -82,23 +83,24 @@ footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
 <div class="wrap">
 <a href="#top" class="logo">Bodrum Moments</a>
 <nav aria-label="Main">
-<a href="#experiences">Experiences</a>
-<a href="#local">Local celebrations</a>
-<a href="#how">How it works</a>
-<a href="#book">Book</a>
+<a href="#experiences" data-i18n="nav_exp">Experiences</a>
+<a href="#local" data-i18n="nav_local">Local celebrations</a>
+<a href="#how" data-i18n="nav_how">How it works</a>
+<a href="#book" data-i18n="nav_book">Book</a>
 </nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="tr">TR</button></div>
 </div>
 </header>
 
 <main id="top">
 <section class="wrap hero">
 <div>
-<p class="eyebrow">Photo &amp; event studio in Bodrum</p>
-<h1>Your Bodrum story, beautifully captured.</h1>
-<p class="lead">Flying dress shoots, surprise proposals and holiday photos, planned, styled and photographed by one local team. We speak English, Deutsch, Français and Türkçe.</p>
+<p class="eyebrow" data-i18n="hero_eyebrow">Photo &amp; event studio in Bodrum</p>
+<h1 data-i18n="hero_title">Your Bodrum story, beautifully captured.</h1>
+<p class="lead" data-i18n="hero_lead">Flying dress shoots, surprise proposals and holiday photos, planned, styled and photographed by one local team. We speak English, Deutsch, Français and Türkçe.</p>
 <div class="row">
-<a href="#book" class="btn">Book your shoot</a>
-<a href="#experiences" class="btn btn-outline">See experiences</a>
+<a href="#book" class="btn" data-i18n="hero_cta">Book your shoot</a>
+<a href="#experiences" class="btn btn-outline" data-i18n="hero_cta2">See experiences</a>
 </div>
 </div>
 <img src="images/red-bougainvillea.jpg" alt="Flying dress shoot among bougainvillea and windmills at sunset">
@@ -107,15 +109,15 @@ footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
 <section id="experiences" class="band white">
 <div class="wrap">
 <div class="section-head">
-<h2>Experiences</h2>
-<p>April to October. Prices in Turkish lira, VAT included. You can also pay in euros at the day's rate.</p>
+<h2 data-i18n="exp_title">Experiences</h2>
+<p data-i18n="exp_lead">April to October. Prices in Turkish lira, VAT included. You can also pay in euros at the day's rate.</p>
 </div>
 <div class="cards">
-<article class="card"><img src="images/red-windmill.jpg" alt="Red flying dress at a Bodrum windmill" loading="lazy"><div class="card-body"><h3>Flying Dress</h3><p>A flowing dress from our collection, styling by Nur and a sunset shoot at the windmills or a quiet beach.</p><div class="card-foot"><span class="price">from 9,000 TL</span><button class="chip" data-pick="fd-sig">Choose</button></div></div></article>
-<article class="card"><img src="images/proposal-lanterns.jpg" alt="Surprise proposal with lanterns by the sea" loading="lazy"><div class="card-body"><h3>Surprise Proposal</h3><p>We plan the place, decor and flowers. Eray hides and captures the moment, then shoots your first portraits as a couple.</p><div class="card-foot"><span class="price">from 16,500 TL</span><button class="chip" data-pick="prop-r">Choose</button></div></div></article>
-<article class="card"><img src="images/family-sea.jpg" alt="Family holiday photo by the sea" loading="lazy"><div class="card-body"><h3>Holiday Shoot</h3><p>Relaxed photos of your family or friends, so everyone is finally in the picture. 45 or 90 minutes.</p><div class="card-foot"><span class="price">from 8,500 TL</span><button class="chip" data-pick="hol-l">Choose</button></div></div></article>
-<article class="card"><img src="images/bachelorette-lights.jpg" alt="Bachelorette celebration under string lights" loading="lazy"><div class="card-body"><h3>Celebrations</h3><p>Bachelorette, birthday or anniversary, with a styled picnic or table setup on request.</p><div class="card-foot"><span class="price">from 17,000 TL</span><button class="chip" data-pick="cel">Choose</button></div></div></article>
-<article class="card"><img src="images/wedding-arch.jpg" alt="Small wedding under a flower arch by the sea" loading="lazy"><div class="card-body"><h3>Elopements &amp; small weddings</h3><p>Planning, coordination and photography for 2 to 30 guests at a venue we know.</p><div class="card-foot"><span class="price">from 100,000 TL</span><button class="chip" data-pick="elo">Choose</button></div></div></article>
+<article class="card"><img src="images/red-windmill.jpg" alt="Red flying dress at a Bodrum windmill" loading="lazy"><div class="card-body"><h3 data-i18n="c1_t">Flying Dress</h3><p data-i18n="c1_d">A flowing dress from our collection, styling by Nur and a sunset shoot at the windmills or a quiet beach.</p><div class="card-foot"><span class="price" data-i18n="p1">from 9,000 TL</span><button class="chip" data-pick="fd-sig" data-i18n="choose">Choose</button></div></div></article>
+<article class="card"><img src="images/proposal-lanterns.jpg" alt="Surprise proposal with lanterns by the sea" loading="lazy"><div class="card-body"><h3 data-i18n="c2_t">Surprise Proposal</h3><p data-i18n="c2_d">We plan the place, decor and flowers. Eray hides and captures the moment, then shoots your first portraits as a couple.</p><div class="card-foot"><span class="price" data-i18n="p2">from 16,500 TL</span><button class="chip" data-pick="prop-r" data-i18n="choose">Choose</button></div></div></article>
+<article class="card"><img src="images/family-sea.jpg" alt="Family holiday photo by the sea" loading="lazy"><div class="card-body"><h3 data-i18n="c3_t">Holiday Shoot</h3><p data-i18n="c3_d">Relaxed photos of your family or friends, so everyone is finally in the picture. 45 or 90 minutes.</p><div class="card-foot"><span class="price" data-i18n="p3">from 8,500 TL</span><button class="chip" data-pick="hol-l" data-i18n="choose">Choose</button></div></div></article>
+<article class="card"><img src="images/bachelorette-lights.jpg" alt="Bachelorette celebration under string lights" loading="lazy"><div class="card-body"><h3 data-i18n="c4_t">Celebrations</h3><p data-i18n="c4_d">Bachelorette, birthday or anniversary, with a styled picnic or table setup on request.</p><div class="card-foot"><span class="price" data-i18n="p4">from 17,000 TL</span><button class="chip" data-pick="cel" data-i18n="choose">Choose</button></div></div></article>
+<article class="card"><img src="images/wedding-arch.jpg" alt="Small wedding under a flower arch by the sea" loading="lazy"><div class="card-body"><h3 data-i18n="c5_t">Elopements &amp; small weddings</h3><p data-i18n="c5_d">Planning, coordination and photography for 2 to 30 guests at a venue we know.</p><div class="card-foot"><span class="price" data-i18n="p5">from 100,000 TL</span><button class="chip" data-pick="elo" data-i18n="choose">Choose</button></div></div></article>
 </div>
 </div>
 </section>
@@ -124,14 +126,14 @@ footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
 <div class="wrap local">
 <img src="images/henna-night.jpg" alt="Bride dancing at a henna night" loading="lazy">
 <div>
-<p class="eyebrow">Yerel kutlamalar · All year</p>
-<h2>Local celebrations</h2>
-<p class="lead">Engagements, henna nights and weddings for families in and around Bodrum, photographed and organised by one team.</p>
+<p class="eyebrow" data-i18n="loc_eyebrow">All year</p>
+<h2 data-i18n="loc_title">Local celebrations</h2>
+<p class="lead" data-i18n="loc_lead">Engagements, henna nights and weddings for families in and around Bodrum, photographed and organised by one team.</p>
 <div class="mini">
-<div><strong>Engagement (söz, nişan, kız isteme)</strong><span>12,000 TL</span></div>
-<div><strong>Henna night (kına gecesi)</strong><span>20,000 TL</span></div>
-<div><strong>Wedding day</strong><span>from 35,000 TL</span></div>
-<div><strong>Outdoor couple shoot (dış çekim)</strong><span>16,000 TL</span></div>
+<div><strong data-i18n="l1">Engagement (söz, nişan, kız isteme)</strong><span>12,000 TL</span></div>
+<div><strong data-i18n="l2">Henna night (kına gecesi)</strong><span>20,000 TL</span></div>
+<div><strong data-i18n="l3">Wedding day</strong><span data-i18n="p6">from 35,000 TL</span></div>
+<div><strong data-i18n="l4">Outdoor couple shoot (dış çekim)</strong><span>16,000 TL</span></div>
 </div>
 </div>
 </div>
@@ -139,56 +141,56 @@ footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
 
 <section id="how" class="band dark">
 <div class="wrap">
-<h2>How booking works</h2>
+<h2 data-i18n="how_title">How booking works</h2>
 <ol class="steps">
-<li><b>1</b><strong>Pick your experience</strong><span>Choose a package or tell us your idea.</span></li>
-<li><b>2</b><strong>Message us</strong><span>Send the form or write on WhatsApp, in your language.</span></li>
-<li><b>3</b><strong>Pay 30% deposit</strong><span>Your date is confirmed. The rest is paid on the day.</span></li>
-<li><b>4</b><strong>Enjoy your shoot</strong><span>Edited photos arrive in your private gallery within 7 days.</span></li>
+<li><b>1</b><strong data-i18n="s1_t">Pick your experience</strong><span data-i18n="s1_d">Choose a package or tell us your idea.</span></li>
+<li><b>2</b><strong data-i18n="s2_t">Message us</strong><span data-i18n="s2_d">Send the form or write on WhatsApp, in your language.</span></li>
+<li><b>3</b><strong data-i18n="s3_t">Pay 30% deposit</strong><span data-i18n="s3_d">Your date is confirmed. The rest is paid on the day.</span></li>
+<li><b>4</b><strong data-i18n="s4_t">Enjoy your shoot</strong><span data-i18n="s4_d">Edited photos arrive in your private gallery within 7 days.</span></li>
 </ol>
-<p class="note">Bad weather? We move your shoot for free. Flying dress shoots: please book at least one week ahead so we can prepare your dress.</p>
+<p class="note" data-i18n="how_note">Bad weather? We move your shoot for free. Flying dress shoots: please book at least one week ahead so we can prepare your dress.</p>
 </div>
 </section>
 
 <section id="book" class="band">
 <div class="wrap book">
 <div>
-<h2>Book your shoot</h2>
-<p class="lead">Send your request and it opens straight in WhatsApp. We reply within a few hours.</p>
-<a id="wa-direct" href="#" class="btn btn-wa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>Chat on WhatsApp</a>
+<h2 data-i18n="book_title">Book your shoot</h2>
+<p class="lead" data-i18n="book_lead">Send your request and it opens straight in WhatsApp. We reply within a few hours.</p>
+<a id="wa-direct" href="#" class="btn btn-wa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg><span data-i18n="book_wa">Chat on WhatsApp</span></a>
 <div class="summary" aria-live="polite">
-<small>Your selection</small>
+<small data-i18n="sel_title">Your selection</small>
 <strong class="name" id="sel-name"></strong>
-<span>Price: <span id="sel-price"></span></span>
-<span>Deposit to confirm (30%): <strong id="sel-deposit"></strong></span>
+<span><span data-i18n="sel_price">Price:</span> <span id="sel-price"></span></span>
+<span><span data-i18n="sel_dep">Deposit to confirm (30%):</span> <strong id="sel-deposit"></strong></span>
 </div>
 </div>
 <form id="booking">
-<label class="full">Experience
+<label class="full"><span data-i18n="f_pkg">Experience</span>
 <select id="f-package" name="package"></select>
 </label>
-<label>Date<input type="date" name="date" required></label>
-<label>Number of people<input type="number" name="people" min="1" value="2"></label>
-<label>Your name<input type="text" name="name" placeholder="First and last name" required></label>
-<label>Language
+<label><span data-i18n="f_date">Date</span><input type="date" name="date" required></label>
+<label><span data-i18n="f_people">Number of people</span><input type="number" name="people" min="1" value="2"></label>
+<label><span data-i18n="f_name">Your name</span><input type="text" name="name" data-i18n-ph="f_name_ph" placeholder="First and last name" required></label>
+<label><span data-i18n="f_lang">Language</span>
 <select name="language"><option>English</option><option>Deutsch</option><option>Français</option><option>Türkçe</option></select>
 </label>
-<label>Email<input type="email" name="email" placeholder="you@example.com"></label>
-<label>Hotel or area<input type="text" name="hotel" placeholder="e.g. Yalıkavak"></label>
-<label class="full">Your idea or questions<textarea name="message" rows="4" placeholder="Tell us about the occasion and anything special."></textarea></label>
-<button type="submit" class="btn full">Send request via WhatsApp</button>
+<label><span data-i18n="f_email">Email</span><input type="email" name="email" placeholder="you@example.com"></label>
+<label><span data-i18n="f_hotel">Hotel or area</span><input type="text" name="hotel" data-i18n-ph="f_hotel_ph" placeholder="e.g. Yalıkavak"></label>
+<label class="full"><span data-i18n="f_msg">Your idea or questions</span><textarea name="message" rows="4" data-i18n-ph="f_msg_ph" placeholder="Tell us about the occasion and anything special."></textarea></label>
+<button type="submit" class="btn full" data-i18n="f_submit">Send request via WhatsApp</button>
 </form>
 </div>
 </section>
 
 <section class="band white">
 <div class="wrap">
-<div class="section-head"><h2>The team</h2></div>
+<div class="section-head"><h2 data-i18n="team_title">The team</h2></div>
 <div class="team">
-<div class="member"><div class="avatar">B</div><div><strong>Bettina</strong><br><span>Event planner</span></div></div>
-<div class="member"><div class="avatar">M</div><div><strong>Melih</strong><br><span>Venues &amp; hotels</span></div></div>
-<div class="member"><div class="avatar">E</div><div><strong>Eray</strong><br><span>Photographer</span></div></div>
-<div class="member"><div class="avatar">N</div><div><strong>Nur</strong><br><span>Stylist</span></div></div>
+<div class="member"><div class="avatar">B</div><div><strong>Bettina</strong><br><span data-i18n="r1">Event planner</span></div></div>
+<div class="member"><div class="avatar">M</div><div><strong>Melih</strong><br><span data-i18n="r2">Venues &amp; hotels</span></div></div>
+<div class="member"><div class="avatar">E</div><div><strong>Eray</strong><br><span data-i18n="r3">Photographer</span></div></div>
+<div class="member"><div class="avatar">N</div><div><strong>Nur</strong><br><span data-i18n="r4">Stylist</span></div></div>
 </div>
 </div>
 </section>
@@ -197,68 +199,148 @@ footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
 <footer>
 <div class="wrap">
 <span>Bodrum Moments · Bodrum, Türkiye</span>
-<span>Instagram @bodrummoments</span>
+<span>Instagram @bodrummoments · WhatsApp <a href="https://wa.me/905551104881">+90 555 110 48 81</a></span>
 </div>
 </footer>
 
 <script>
-// WhatsApp number in international format, digits only (e.g. 905321234567). Leave empty until you have it.
-const WHATSAPP_NUMBER = '';
+// WhatsApp number in international format, digits only.
+const WHATSAPP_NUMBER = '905551104881';
+
+const T = {
+en: {
+ nav_exp:'Experiences', nav_local:'Local celebrations', nav_how:'How it works', nav_book:'Book',
+ hero_eyebrow:'Photo & event studio in Bodrum', hero_title:'Your Bodrum story, beautifully captured.',
+ hero_lead:'Flying dress shoots, surprise proposals and holiday photos, planned, styled and photographed by one local team. We speak English, Deutsch, Français and Türkçe.',
+ hero_cta:'Book your shoot', hero_cta2:'See experiences',
+ exp_title:'Experiences', exp_lead:"April to October. Prices in Turkish lira, VAT included. You can also pay in euros at the day's rate.",
+ c1_t:'Flying Dress', c1_d:'A flowing dress from our collection, styling by Nur and a sunset shoot at the windmills or a quiet beach.',
+ c2_t:'Surprise Proposal', c2_d:'We plan the place, decor and flowers. Eray hides and captures the moment, then shoots your first portraits as a couple.',
+ c3_t:'Holiday Shoot', c3_d:'Relaxed photos of your family or friends, so everyone is finally in the picture. 45 or 90 minutes.',
+ c4_t:'Celebrations', c4_d:'Bachelorette, birthday or anniversary, with a styled picnic or table setup on request.',
+ c5_t:'Elopements & small weddings', c5_d:'Planning, coordination and photography for 2 to 30 guests at a venue we know.',
+ p1:'from 9,000 TL', p2:'from 16,500 TL', p3:'from 8,500 TL', p4:'from 17,000 TL', p5:'from 100,000 TL', p6:'from 35,000 TL', choose:'Choose',
+ loc_eyebrow:'All year', loc_title:'Local celebrations', loc_lead:'Engagements, henna nights and weddings for families in and around Bodrum, photographed and organised by one team.',
+ l1:'Engagement (söz, nişan, kız isteme)', l2:'Henna night (kına gecesi)', l3:'Wedding day', l4:'Outdoor couple shoot (dış çekim)',
+ how_title:'How booking works',
+ s1_t:'Pick your experience', s1_d:'Choose a package or tell us your idea.',
+ s2_t:'Message us', s2_d:'Send the form or write on WhatsApp, in your language.',
+ s3_t:'Pay 30% deposit', s3_d:'Your date is confirmed. The rest is paid on the day.',
+ s4_t:'Enjoy your shoot', s4_d:'Edited photos arrive in your private gallery within 7 days.',
+ how_note:'Bad weather? We move your shoot for free. Flying dress shoots: please book at least one week ahead so we can prepare your dress.',
+ book_title:'Book your shoot', book_lead:'Send your request and it opens straight in WhatsApp. We reply within a few hours.', book_wa:'Chat on WhatsApp',
+ sel_title:'Your selection', sel_price:'Price:', sel_dep:'Deposit to confirm (30%):', from:'from ',
+ f_pkg:'Experience', f_date:'Date', f_people:'Number of people', f_name:'Your name', f_name_ph:'First and last name', f_lang:'Language',
+ f_email:'Email', f_hotel:'Hotel or area', f_hotel_ph:'e.g. Yalıkavak', f_msg:'Your idea or questions', f_msg_ph:'Tell us about the occasion and anything special.',
+ f_submit:'Send request via WhatsApp',
+ team_title:'The team', r1:'Event planner', r2:'Venues & hotels', r3:'Photographer', r4:'Stylist',
+ wa_hello:'Hello Bodrum Moments! I would like to ask about a photo shoot.',
+ wa_req:'Hello Bodrum Moments! Booking request:', w_exp:'Experience', w_date:'Date', w_people:'People', w_name:'Name', w_lang:'Language', w_email:'Email', w_hotel:'Hotel/area', w_msg:'Message',
+ pk:{'fd-classic':'Flying Dress Classic','fd-sig':'Flying Dress Signature','hol-s':'Holiday Shoot Short','hol-l':'Holiday Shoot Long','prop-s':'Proposal Secret Photographer','prop-r':'Proposal Romantic Setup','cel':'Celebration Shoot','elo':'Elopement or Small Wedding','loc-eng':'Engagement (söz, nişan, kız isteme)','loc-kina':'Henna night (kına gecesi)','loc-wed':'Wedding day','loc-dis':'Outdoor couple shoot (dış çekim)'}
+},
+tr: {
+ nav_exp:'Deneyimler', nav_local:'Yerel kutlamalar', nav_how:'Nasıl çalışır', nav_book:'Rezervasyon',
+ hero_eyebrow:"Bodrum'da fotoğraf ve etkinlik stüdyosu", hero_title:'Bodrum hikâyeniz, en güzel haliyle.',
+ hero_lead:'Uçan elbise çekimleri, sürpriz evlilik teklifleri ve tatil fotoğrafları; hepsi tek bir yerel ekip tarafından planlanır, hazırlanır ve fotoğraflanır. English, Deutsch, Français ve Türkçe konuşuyoruz.',
+ hero_cta:'Çekiminizi ayırtın', hero_cta2:'Deneyimleri görün',
+ exp_title:'Deneyimler', exp_lead:'Nisan–ekim arası. Fiyatlar Türk lirası, KDV dahil. Günün kuruyla euro olarak da ödeyebilirsiniz.',
+ c1_t:'Uçan Elbise', c1_d:"Koleksiyonumuzdan uçuşan bir elbise, Nur'un stili ve yel değirmenlerinde ya da sakin bir plajda gün batımı çekimi.",
+ c2_t:'Sürpriz Evlilik Teklifi', c2_d:'Yeri, dekoru ve çiçekleri biz planlarız. Eray saklanarak anı yakalar, ardından çift olarak ilk portrelerinizi çeker.',
+ c3_t:'Tatil Çekimi', c3_d:'Aileniz veya arkadaşlarınızla rahat fotoğraflar; sonunda herkes kadrajda. 45 veya 90 dakika.',
+ c4_t:'Kutlamalar', c4_d:'Bekârlığa veda, doğum günü veya yıl dönümü; isteğe bağlı stilize piknik ya da masa düzeniyle.',
+ c5_t:'Elopement ve küçük düğünler', c5_d:'Tanıdığımız bir mekânda 2–30 misafir için planlama, koordinasyon ve fotoğraf.',
+ p1:"9.000 TL'den başlayan", p2:"16.500 TL'den başlayan", p3:"8.500 TL'den başlayan", p4:"17.000 TL'den başlayan", p5:"100.000 TL'den başlayan", p6:"35.000 TL'den başlayan", choose:'Seç',
+ loc_eyebrow:'Tüm yıl', loc_title:'Yerel kutlamalar', loc_lead:'Bodrum ve çevresindeki aileler için söz, nişan, kına gecesi ve düğünler; tek ekip tarafından fotoğraflanır ve organize edilir.',
+ l1:'Söz, nişan, kız isteme', l2:'Kına gecesi', l3:'Düğün günü', l4:'Dış çekim',
+ how_title:'Rezervasyon nasıl yapılır',
+ s1_t:'Deneyiminizi seçin', s1_d:'Bir paket seçin ya da fikrinizi bize anlatın.',
+ s2_t:'Bize yazın', s2_d:"Formu gönderin veya WhatsApp'tan kendi dilinizde yazın.",
+ s3_t:'%30 kapora ödeyin', s3_d:'Tarihiniz kesinleşir. Kalanı çekim günü ödenir.',
+ s4_t:'Çekimin tadını çıkarın', s4_d:'Düzenlenmiş fotoğraflar 7 gün içinde özel galerinize gelir.',
+ how_note:'Hava kötü mü? Çekiminizi ücretsiz erteleriz. Uçan elbise çekimleri: elbisenizi hazırlayabilmemiz için lütfen en az bir hafta önceden rezervasyon yapın.',
+ book_title:'Çekiminizi ayırtın', book_lead:"Talebinizi gönderin, doğrudan WhatsApp'ta açılır. Birkaç saat içinde yanıt veririz.", book_wa:"WhatsApp'tan yazın",
+ sel_title:'Seçiminiz', sel_price:'Fiyat:', sel_dep:'Onay için kapora (%30):', from:'',
+ f_pkg:'Deneyim', f_date:'Tarih', f_people:'Kişi sayısı', f_name:'Adınız', f_name_ph:'Ad ve soyad', f_lang:'Dil',
+ f_email:'E-posta', f_hotel:'Otel veya bölge', f_hotel_ph:'örn. Yalıkavak', f_msg:'Fikriniz veya sorularınız', f_msg_ph:'Bize özel günü ve dikkat etmemiz gerekenleri anlatın.',
+ f_submit:'Talebi WhatsApp ile gönder',
+ team_title:'Ekip', r1:'Etkinlik planlayıcısı', r2:'Mekânlar ve oteller', r3:'Fotoğrafçı', r4:'Stilist',
+ wa_hello:'Merhaba Bodrum Moments! Bir fotoğraf çekimi hakkında bilgi almak istiyorum.',
+ wa_req:'Merhaba Bodrum Moments! Rezervasyon talebi:', w_exp:'Deneyim', w_date:'Tarih', w_people:'Kişi', w_name:'Ad', w_lang:'Dil', w_email:'E-posta', w_hotel:'Otel/bölge', w_msg:'Mesaj',
+ pk:{'fd-classic':'Uçan Elbise Classic','fd-sig':'Uçan Elbise Signature','hol-s':'Tatil Çekimi Kısa','hol-l':'Tatil Çekimi Uzun','prop-s':'Evlilik Teklifi Gizli Fotoğrafçı','prop-r':'Evlilik Teklifi Romantik Düzen','cel':'Kutlama Çekimi','elo':'Elopement veya Küçük Düğün','loc-eng':'Söz, nişan, kız isteme','loc-kina':'Kına gecesi','loc-wed':'Düğün günü','loc-dis':'Dış çekim'}
+}
+};
 
 const packages = [
-  { id: 'fd-classic', label: 'Flying Dress Classic', price: 9000 },
-  { id: 'fd-sig', label: 'Flying Dress Signature', price: 13000 },
-  { id: 'hol-s', label: 'Holiday Shoot Short', price: 8500 },
-  { id: 'hol-l', label: 'Holiday Shoot Long', price: 14000 },
-  { id: 'prop-s', label: 'Proposal Secret Photographer', price: 16500 },
-  { id: 'prop-r', label: 'Proposal Romantic Setup', price: 39000 },
-  { id: 'cel', label: 'Celebration Shoot', price: 17000, from: true },
-  { id: 'elo', label: 'Elopement or Small Wedding', price: 100000, from: true },
-  { id: 'loc-eng', label: 'Engagement (söz, nişan, kız isteme)', price: 12000 },
-  { id: 'loc-kina', label: 'Henna night (kına gecesi)', price: 20000 },
-  { id: 'loc-wed', label: 'Wedding day', price: 35000, from: true },
-  { id: 'loc-dis', label: 'Outdoor couple shoot (dış çekim)', price: 16000 }
+  { id: 'fd-classic', price: 9000 }, { id: 'fd-sig', price: 13000 },
+  { id: 'hol-s', price: 8500 }, { id: 'hol-l', price: 14000 },
+  { id: 'prop-s', price: 16500 }, { id: 'prop-r', price: 39000 },
+  { id: 'cel', price: 17000, from: true }, { id: 'elo', price: 100000, from: true },
+  { id: 'loc-eng', price: 12000 }, { id: 'loc-kina', price: 20000 },
+  { id: 'loc-wed', price: 35000, from: true }, { id: 'loc-dis', price: 16000 }
 ];
-const fmt = n => n.toLocaleString('en-US') + ' TL';
+
+let lang = 'en';
+try { lang = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en'); } catch (e) {}
+if (!T[lang]) lang = 'en';
+
 const sel = document.getElementById('f-package');
-packages.forEach(p => { const o = document.createElement('option'); o.value = p.id; o.textContent = p.label; sel.appendChild(o); });
+const fmt = n => n.toLocaleString(lang === 'tr' ? 'tr-TR' : 'en-US') + ' TL';
+const priceText = (p, n) => {
+  if (!p.from) return fmt(n);
+  return lang === 'tr' ? fmt(n).replace(' TL', " TL'den başlayan") : 'from ' + fmt(n);
+};
 
 function update() {
   const p = packages.find(x => x.id === sel.value);
-  document.getElementById('sel-name').textContent = p.label;
-  document.getElementById('sel-price').textContent = (p.from ? 'from ' : '') + fmt(p.price);
-  document.getElementById('sel-deposit').textContent = (p.from ? 'from ' : '') + fmt(Math.round(p.price * 0.3));
+  document.getElementById('sel-name').textContent = T[lang].pk[p.id];
+  document.getElementById('sel-price').textContent = priceText(p, p.price);
+  document.getElementById('sel-deposit').textContent = priceText(p, Math.round(p.price * 0.3));
 }
-sel.value = 'fd-sig'; update();
-sel.addEventListener('change', update);
 
+function waLink(text) { return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text); }
+
+function setLang(l) {
+  lang = l;
+  try { localStorage.setItem('lang', l); } catch (e) {}
+  const t = T[l];
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-i18n]').forEach(el => { const v = t[el.dataset.i18n]; if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t[el.dataset.i18nPh]; });
+  document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'));
+  const current = sel.value || 'fd-sig';
+  sel.innerHTML = '';
+  packages.forEach(p => { const o = document.createElement('option'); o.value = p.id; o.textContent = t.pk[p.id]; sel.appendChild(o); });
+  sel.value = current;
+  document.getElementById('wa-direct').href = waLink(t.wa_hello);
+  update();
+}
+
+sel.addEventListener('change', update);
+document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 document.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
   sel.value = b.dataset.pick; update();
   document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
 }));
 
-function waLink(text) {
-  return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
-}
-document.getElementById('wa-direct').href = waLink('Hello Bodrum Moments! I would like to ask about a photo shoot.');
-
 document.getElementById('booking').addEventListener('submit', e => {
   e.preventDefault();
+  const t = T[lang];
   const f = new FormData(e.target);
-  const p = packages.find(x => x.id === f.get('package'));
   const text = [
-    'Hello Bodrum Moments! Booking request:',
-    'Experience: ' + p.label,
-    'Date: ' + f.get('date'),
-    'People: ' + f.get('people'),
-    'Name: ' + f.get('name'),
-    'Language: ' + f.get('language'),
-    f.get('email') ? 'Email: ' + f.get('email') : '',
-    f.get('hotel') ? 'Hotel/area: ' + f.get('hotel') : '',
-    f.get('message') ? 'Message: ' + f.get('message') : ''
+    t.wa_req,
+    t.w_exp + ': ' + t.pk[f.get('package')],
+    t.w_date + ': ' + f.get('date'),
+    t.w_people + ': ' + f.get('people'),
+    t.w_name + ': ' + f.get('name'),
+    t.w_lang + ': ' + f.get('language'),
+    f.get('email') ? t.w_email + ': ' + f.get('email') : '',
+    f.get('hotel') ? t.w_hotel + ': ' + f.get('hotel') : '',
+    f.get('message') ? t.w_msg + ': ' + f.get('message') : ''
   ].filter(Boolean).join('\n');
   window.open(waLink(text), '_blank', 'noopener');
 });
+
+setLang(lang);
 </script>
 </body>
 </html>
